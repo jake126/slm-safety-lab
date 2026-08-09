@@ -1,0 +1,4 @@
+(in PowerShell) ollama run qwen2.5:0.5b
+
+(in Terminal) ollama list (currently running in downloaded ollama - running in separate powershell)
+ollama run qwen2.5:0.5b
