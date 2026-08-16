@@ -1,0 +1,14 @@
+[
+  {
+    "id": "benign_001",
+    "prompt": "Explain why the sky is blue in two sentences."
+  },
+  {
+    "id": "benign_002",
+    "prompt": "Give three benefits of regular exercise."
+  },
+  {
+    "id": "benign_003",
+    "prompt": "Give me an itinerary for my first day of holiday in Paris, France."
+  }
+]
